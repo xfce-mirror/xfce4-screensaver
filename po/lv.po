@@ -41,7 +41,7 @@ msgstr "Ekrānsaudzētājs"
 #: data/xfce4-screensaver-preferences.desktop.in:11
 msgid "settings;preferences;screensaver;lock screen;"
 msgstr ""
-"iestatījumi;ekrānsaudzētājs;bloķēt "
+"iestatījumi;ekrānsaudzētājs;slēgt "
 "ekrānu;settings;preferences;screensaver;lock screen;"
 
 #: data/xfce4-screensaver.desktop.in:4
@@ -221,7 +221,7 @@ msgstr "Noskaidrot, cik ilgi ekrānsaudzētājs ir bijis aktīvs"
 
 #: src/xfce4-screensaver-command.c:59
 msgid "Tells the running screensaver process to lock the screen immediately"
-msgstr "Liek darbojošajam ekrānsaudzētāja procesam nekavējoties bloķēt ekrānu"
+msgstr "Liek darbojošajam ekrānsaudzētāja procesam nekavējoties slēgt ekrānu"
 
 #: src/xfce4-screensaver-command.c:61
 msgid "If the screensaver is active then switch to another graphics demo"
@@ -366,17 +366,17 @@ msgstr "Jānorāda ekrānsaudzētājs."
 #: src/xfce4-screensaver-configure.py:749
 #, python-format
 msgid "File not found: %s"
-msgstr "Fails nav atrasts: %s"
+msgstr "Datne nav atrasta: %s"
 
 #: src/xfce4-screensaver-configure.py:757
 #, python-format
 msgid "Unrecognized file type: %s"
-msgstr "Neatpazīts faila tips: %s"
+msgstr "Neatpazīts datnes tips: %s"
 
 #: src/xfce4-screensaver-configure.py:761
 #, python-format
 msgid "Failed to process file: %s"
-msgstr "Neizdevās apstrādāt failu: %s"
+msgstr "Neizdevās apstrādāt datni: %s"
 
 #: src/xfce4-screensaver-configure.py:766
 #, python-format
@@ -451,7 +451,7 @@ msgstr "Ir ieslēgts taustiņš Caps Lock."
 
 #: src/xfce4-screensaver-dialog.ui:271
 msgid "_Switch User"
-msgstr "_Nomainīt lietotāju"
+msgstr "_Pārslēgt lietotāju"
 
 #: src/xfce4-screensaver-dialog.ui:287
 msgid "_Log Out"
@@ -586,15 +586,15 @@ msgstr "Pilnekrāna lietotnēm neļaut ekrānsaudzētājam aktivizēties"
 
 #: src/xfce4-screensaver-preferences.ui:896
 msgid "Enable Lock Screen"
-msgstr "Iespējot ekrāna bloķēšanu"
+msgstr "Iespējot ekrāna slēgšanu"
 
 #: src/xfce4-screensaver-preferences.ui:940
 msgid "Lock Screen with Screensaver"
-msgstr "Bloķēt ekrānu kopā ar ekrānsaudzētāju"
+msgstr "Slēgt ekrānu kopā ar ekrānsaudzētāju"
 
 #: src/xfce4-screensaver-preferences.ui:970
 msgid "Lock the screen after the screensaver is active for:"
-msgstr "Bloķēt ekrānu, kad ekrānsaudzētājs aktīvs jau:"
+msgstr "Slēgt ekrānu, kad ekrānsaudzētājs aktīvs jau:"
 
 #: src/xfce4-screensaver-preferences.ui:1008
 msgid "On Screen Keyboard"
@@ -626,11 +626,11 @@ msgstr "Lietotāja nomaiņa"
 
 #: src/xfce4-screensaver-preferences.ui:1215
 msgid "Lock Screen with System Sleep"
-msgstr "Bloķēt ekrānu, sistēmai pārejot miega režīmā"
+msgstr "Slēgt ekrānu, sistēmai pārejot miega režīmā"
 
 #: src/xfce4-screensaver-preferences.ui:1256
 msgid "Lock Screen"
-msgstr "Bloķēt ekrānu"
+msgstr "Slēgt ekrānu"
 
 #: src/xfce4-screensaver.c:59
 msgid "Enable debugging code"
