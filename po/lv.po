@@ -463,7 +463,7 @@ msgstr "A_tcelt"
 
 #: src/xfce4-screensaver-dialog.ui:319
 msgid "_Unlock"
-msgstr "_Atbloķēt"
+msgstr "_Atslēgt"
 
 #: src/xfce4-screensaver-dialog.ui:377
 msgid "<b>%h</b>"
@@ -529,7 +529,7 @@ msgstr "Darbojas kā root"
 
 #: src/xfce4-screensaver-preferences.ui:386
 msgid "The screen will not be locked for the root user."
-msgstr "Root lietotājam ekrāns netiks bloķēts."
+msgstr "Root lietotājam ekrāns netiks slēgts."
 
 #: src/xfce4-screensaver-preferences.ui:427
 msgid "Resolve"
@@ -543,7 +543,7 @@ msgstr ""
 
 #: src/xfce4-screensaver-preferences.ui:489
 msgid "Your computer may not be locked when you close the lid."
-msgstr "Aizverot vāku, dators var netikt bloķēts."
+msgstr "Aizverot vāku, dators var netikt slēgts."
 
 #: src/xfce4-screensaver-preferences.ui:538
 msgid "Enable Screensaver"
@@ -638,7 +638,7 @@ msgstr "Iespējot atkļūdošanas kodu"
 
 #: src/xfce4-screensaver.desktop.in.in:5
 msgid "Launch screensaver and locker program"
-msgstr "Palaist ekrānsaudzētāja un bloķēšanas programmu"
+msgstr "Palaist ekrānsaudzētāja un ekrāna slēgšanas programmu"
 
 #: src/xfcekbd-indicator.c:408
 msgid "XKB initialization error"
