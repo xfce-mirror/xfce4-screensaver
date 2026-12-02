@@ -74,7 +74,8 @@ gs_auth_verify_user (const char *username,
                      gpointer data,
                      GError **error);
 
+#endif /* NO_LOCKING */
+
 G_END_DECLS
 
-#endif /* NO_LOCKING */
 #endif /* SRC_GS_AUTH_H_ */

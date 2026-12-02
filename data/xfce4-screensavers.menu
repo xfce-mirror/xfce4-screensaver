@@ -17,4 +17,9 @@
     <Category>Screensaver</Category>
   </Include>
 
+  <Exclude>
+    <Filename>xscreensaver.desktop</Filename>
+    <Filename>xscreensaver-settings.desktop</Filename>
+  </Exclude>
+
 </Menu>

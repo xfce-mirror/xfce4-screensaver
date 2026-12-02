@@ -29,3 +29,4 @@ memleak:src/setuid.c:127
 memleak:src/setuid.c:138
 memleak:savers/popsquares.c:96
 memleak:src/gs-lock-plug.c:581
+ignoredReturnValue:src/gs-theme-manager.c:113

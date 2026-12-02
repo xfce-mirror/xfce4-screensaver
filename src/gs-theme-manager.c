@@ -30,6 +30,7 @@
 #endif /* HAVE_UNISTD_H */
 
 #include <garcon/garcon.h>
+#include <glib/gstdio.h>
 
 #include "gs-debug.h"
 #include "gs-theme-manager.h"
@@ -63,6 +64,79 @@ static const char *known_engine_locations[] = {
     "/usr/lib/xscreensaver",
     NULL
 };
+
+static void
+update_xscreensaver_desktop_file_directory (void) {
+    GHashTable *savers = g_hash_table_new_full (g_str_hash, g_str_equal, g_free, NULL);
+    gchar *dirname = g_build_filename (g_get_user_data_dir (), "applications", "screensavers", NULL);
+    if (!g_file_test (dirname, G_FILE_TEST_EXISTS)) {
+        g_mkdir_with_parents (dirname, 0755);
+    }
+
+    /* add desktop files for existing screensaver binaries */
+    for (gint i = 1; known_engine_locations[i] != NULL; i++) {
+        GDir *dir = g_dir_open (known_engine_locations[i], 0, NULL);
+        if (dir == NULL) {
+            continue;
+        }
+
+        for (const gchar *name = g_dir_read_name (dir); name != NULL; name = g_dir_read_name (dir)) {
+            gboolean is_saver = TRUE;
+            for (gint j = 0; name[j] != '\0'; j++) {
+                if (!g_ascii_isalnum (name[j]) || !g_ascii_islower (name[j])) {
+                    is_saver = FALSE;
+                    break;
+                }
+            }
+            if (!is_saver) {
+                continue;
+            }
+
+            gchar *basename = g_strdup_printf ("%s.desktop", name);
+            gchar *filename = g_build_filename (dirname, basename, NULL);
+            if (!g_file_test (filename, G_FILE_TEST_EXISTS)) {
+                gchar *up_name = g_strdup (name);
+                *up_name = g_ascii_toupper (*up_name);
+                gchar *contents = g_strdup_printf (
+                    "[Desktop Entry]\n"
+                    "Name=%s\n"
+                    "Exec=%s/%s --root\n"
+                    "TryExec=%s/%s\n"
+                    "StartupNotify=false\n"
+                    "Terminal=false\n"
+                    "Type=Application\n"
+                    "Categories=Screensaver;\n"
+                    "OnlyShowIn=XFCE;\n"
+                    "Hidden=true\n",
+                    up_name, known_engine_locations[i], name, known_engine_locations[i], name);
+
+                g_file_set_contents (filename, contents, -1, NULL);
+                g_free (contents);
+                g_free (up_name);
+            }
+
+            g_hash_table_add (savers, basename);
+            g_free (filename);
+        }
+
+        g_dir_close (dir);
+    }
+
+    /* remove desktop files that don't match a screensaver binary */
+    GDir *dir = g_dir_open (dirname, 0, NULL);
+    if (dir != NULL) {
+        for (const gchar *name = g_dir_read_name (dir); name != NULL; name = g_dir_read_name (dir)) {
+            if (!g_hash_table_contains (savers, name)) {
+                gchar *filename = g_build_filename (dirname, name, NULL);
+                g_unlink (filename);
+                g_free (filename);
+            }
+        }
+    }
+
+    g_free (dirname);
+    g_hash_table_destroy (savers);
+}
 
 /* Returns the full path to the queried command */
 static char *
@@ -312,6 +386,7 @@ get_themes_menu (void) {
        and since this is only run once we'll do it here */
     add_known_engine_locations_to_path ();
 
+    update_xscreensaver_desktop_file_directory ();
     menu = garcon_menu_new_for_path (menu_file);
     if (!garcon_menu_load (menu, NULL, NULL)) {
         g_warning ("Failed to load menu.");
