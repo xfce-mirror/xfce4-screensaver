@@ -559,7 +559,7 @@ msgstr "Konfigurēt ekrānsaudzētāju"
 
 #: src/xfce4-screensaver-preferences.ui:689
 msgid "Configure..."
-msgstr "Iestatīt..."
+msgstr "Konfigurēt..."
 
 #: src/xfce4-screensaver-preferences.ui:729
 msgid "Change theme after:"
