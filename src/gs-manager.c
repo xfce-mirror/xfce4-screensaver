@@ -66,6 +66,8 @@ struct GSManagerPrivate {
 
     guint dialog_up : 1;
     guint dpms_off : 1;
+    guint rebuilding : 1;
+    guint rebuild_pending : 1;
 
     guint lock_timeout_id;
     guint cycle_timeout_id;
@@ -999,7 +1001,6 @@ remove_window (gpointer monitor,
 static void
 recreate_windows (GSManager *manager) {
     GdkDisplay *display = gdk_display_get_default ();
-    guint n_monitors = gdk_display_get_n_monitors (display);
 
     gs_debug ("Reconfiguring monitors, recreating windows");
 
@@ -1019,18 +1020,35 @@ recreate_windows (GSManager *manager) {
     }
 #endif
 
-    g_hash_table_remove_all (manager->priv->jobs);
-#ifdef ENABLE_WAYLAND
-    if (manager->priv->lock_manager != NULL) {
-        g_hash_table_foreach (manager->priv->windows, remove_window, manager);
+    /*
+     * Showing a window can dispatch further monitor changes (on Wayland, realizing a lock
+     * surface does a roundtrip). Don't start a nested rebuild in that case: let the current
+     * one notice the change and start over against the fresh monitor list.
+     */
+    manager->priv->rebuild_pending = TRUE;
+    if (manager->priv->rebuilding) {
+        return;
     }
-#endif
-    g_hash_table_remove_all (manager->priv->windows);
 
-    for (guint n = 0; n < n_monitors; n++) {
-        GdkMonitor *monitor = gdk_display_get_monitor (display, n);
-        gs_manager_create_window_for_monitor (manager, monitor);
+    manager->priv->rebuilding = TRUE;
+    while (manager->priv->rebuild_pending) {
+        manager->priv->rebuild_pending = FALSE;
+
+        g_hash_table_remove_all (manager->priv->jobs);
+#ifdef ENABLE_WAYLAND
+        if (manager->priv->lock_manager != NULL) {
+            g_hash_table_foreach (manager->priv->windows, remove_window, manager);
+        }
+#endif
+        g_hash_table_remove_all (manager->priv->windows);
+
+        guint n_monitors = gdk_display_get_n_monitors (display);
+        for (guint n = 0; n < n_monitors && !manager->priv->rebuild_pending; n++) {
+            GdkMonitor *monitor = gdk_display_get_monitor (display, n);
+            gs_manager_create_window_for_monitor (manager, monitor);
+        }
     }
+    manager->priv->rebuilding = FALSE;
 }
 
 static void
