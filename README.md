@@ -2,32 +2,16 @@
 
 # xfce4-screensaver
 
-Xfce4-screensaver is a screen saver and locker that aims to have
-simple, sane, secure defaults and be well integrated with the desktop.
+xfce4-screensaver is a screen saver and locker for the
+[Xfce](https://www.xfce.org/) desktop environment that aims to have simple,
+sane, secure defaults and be well integrated with the desktop.
 
-This project is a port of [MATE Screensaver](https://github.com/mate-desktop/mate-screensaver),
-itself a port of [GNOME Screensaver](https://gitlab.gnome.org/Archive/gnome-screensaver).
-It has been tightly integrated with the Xfce desktop, utilizing Xfce
-libraries and the Xfconf configuration backend.
+It is a port of [MATE Screensaver](https://github.com/mate-desktop/mate-screensaver),
+itself a port of [GNOME Screensaver](https://gitlab.gnome.org/Archive/gnome-screensaver),
+tightly integrated with the Xfce libraries and the Xfconf configuration
+backend. X11 and Wayland (experimental) are supported.
 
 ----
-
-### Features
-
- - Integration with the Xfce desktop per-monitor wallpaper
- - Locking down of configuration settings via Xfconf
- - Support for XScreensaver screensavers
- - (optional) Integration with ConsoleKit and Systemd
- - DBUS interface for limited control and querying screensaver status
- - Idle time and inhibition state are based on the X11 Screensaver extension
- - Shared styles with LightDM GTK+ Greeter
- - No GNOME or MATE dependencies. Requirements are lightweight and shared with Xfce.
- - Full translation support into many languages
- - User switching
-
-### Known Issues
-
- - Allow embedding a keyboard into the window, `/embedded-keyboard-enabled`, may be non-functional. Onboard crashes when embedded.
 
 ### Homepage
 
@@ -35,21 +19,43 @@ libraries and the Xfconf configuration backend.
 
 ### Changelog
 
-See [NEWS](https://gitlab.xfce.org/apps/xfce4-screensaver/-/blob/master/NEWS) for details on changes and fixes made in the current release.
+See [NEWS](https://gitlab.xfce.org/apps/xfce4-screensaver/-/blob/master/NEWS) for
+details on changes and fixes made in the current release.
 
 ### Source Code Repository
 
-[Xfce4-screensaver source code](https://gitlab.xfce.org/apps/xfce4-screensaver)
+[xfce4-screensaver source code](https://gitlab.xfce.org/apps/xfce4-screensaver)
 
 ### Download a Release Tarball
 
-[Xfce4-screensaver archive](https://archive.xfce.org/src/apps/xfce4-screensaver)
+[xfce4-screensaver archive](https://archive.xfce.org/src/apps/xfce4-screensaver)
     or
-[Xfce4-screensaver tags](https://gitlab.xfce.org/apps/xfce4-screensaver/-/tags)
+[xfce4-screensaver tags](https://gitlab.xfce.org/apps/xfce4-screensaver/-/tags)
+
+### Required Packages
+
+See [meson.build](meson.build) for the required dependencies and their minimum
+versions.
+
+Some features depend on optional packages and can be turned on or off with
+Meson options:
+
+* X11 support (option `x11`): libX11, libXext, libXScrnSaver, libxklavier,
+  libwnck and GTK built with the X11 backend.
+* Wayland support (option `wayland`, experimental): libxfce4windowing,
+  libwlembed, wayland-protocols and GTK built with the Wayland backend.
+* Authentication (option `authentication-scheme`): PAM for `pam`, libcrypt for
+  `pwent`.
+* Session manager integration (option `session-manager`): libsystemd for
+  `systemd`, libelogind for `elogind`.
+* Documentation (option `docs`): xmlto and docbook-xml.
+
+At least one of X11 or Wayland must be enabled, otherwise the configuration
+fails.
 
 ### Installation
 
-From source code repository: 
+From source code repository:
 
     % cd xfce4-screensaver
     % meson setup build
@@ -64,28 +70,57 @@ From release tarball:
     % meson compile -C build
     % meson install -C build
 
-You may need to set your PAM auth type if it is not correctly detected.
+#### Build Options
 
-`-Dpam-auth-type=<auth-type>   specify pam auth type (common or system)`
+Build options are passed to `meson setup`. Run `meson configure build` to list
+all of them with their current values.
 
-If you are using bsdauth or shadow auth, then you will need to make sure the
-following is done after installation:
+The optional features accept `auto` (enabled only if their dependencies are
+found), `enabled` (the configuration fails if the dependencies are missing) or
+`disabled`. X11 defaults to `auto`, Wayland to `disabled`. For example, to build
+with Wayland support only:
 
-    chown root:root $libexecdir/xfce4-screensaver-dialog
-    chmod +s $libexecdir/xfce4-screensaver-dialog
+    % meson setup build -Dx11=disabled -Dwayland=enabled
+
+Passwords are checked with PAM by default. Use `-Dauthentication-scheme=` to
+choose `helper` (an external program set with `-Dpasswd-helper=<path>`),
+`bsdauth` (OpenBSD), `pwent` or `none` (locking disabled). If the PAM auth type
+is not detected correctly, set `-Dpam-auth-type=common` or `system`.
+
+Other options:
+
+* `xscreensaverhackdir`: directory with the XScreenSaver hacks (autodetected,
+  `no` to disable).
+* `kbd-layout-indicator`: keyboard layout indicator (X11 only, default `true`).
+* `docdir`: where to install the documentation (autodetected).
+* `pam-prefix`: where to install the PAM files (default: sysconfdir).
+* `linux-pam-localedir`: Linux-PAM locale directory, used to filter
+  authentication messages (autodetected).
+* `shadow`: shadow password support for the `pwent` scheme (default `true`).
+
+With `bsdauth` or `pwent` with shadow passwords, the dialog must be setuid root
+after installation:
+
+    % chown root:root $libexecdir/xfce4-screensaver-dialog
+    % chmod +s $libexecdir/xfce4-screensaver-dialog
 
 ### Uninstallation
 
-    % ninja uninstall -C build
+From source code repository or tarball:
+
+    $ ninja uninstall -C build
+
+### Known Issues
+
+* Embedding a keyboard into the window (`/embedded-keyboard-enabled`) may not
+  work: Onboard crashes when embedded.
 
 ### Reporting Bugs
 
-Visit the [reporting bugs](https://docs.xfce.org/apps/xfce4-screensaver/bugs) page to view currently open bug reports and instructions on reporting new bugs or submitting bugfixes.
+Visit the [reporting bugs](https://docs.xfce.org/apps/xfce4-screensaver/bugs)
+page to view currently open bug reports and instructions on reporting new bugs
+or submitting bugfixes.
 
-In the bug report please include information about your system, if possible:
-
- - What operating system and version
- - What version of xfce4-screensaver, i.e. the output of the `xfce4-screensaver-command --version` command
-
-If you want to debug your installation you may also be able to get meaningful debug output when starting xfce4-screensaver from the debug script:
-`./src/debug-screensaver.sh`
+Please include your operating system and version, and the output of
+`xfce4-screensaver-command --version`. For debug output, start
+xfce4-screensaver with the `./src/debug-screensaver.sh` script.
