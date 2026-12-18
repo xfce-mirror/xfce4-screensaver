@@ -30,23 +30,23 @@ msgstr "Xfce экран сақтағышы"
 
 #: data/xfce4-screensaver-preferences.desktop.in:4
 msgid "Set your screensaver preferences"
-msgstr "Экран сақтағышының баптауларын орнату"
+msgstr "Экран сақтағышты баптау"
 
 #: data/xfce4-screensaver-preferences.desktop.in:5
 #: src/xfce4-screensaver-preferences.ui:875
 #: src/xfce4-screensaver.desktop.in.in:6
 msgid "Screensaver"
-msgstr "Экран қорғаушысы"
+msgstr "Экран сақтағыш"
 
 #: data/xfce4-screensaver-preferences.desktop.in:11
 msgid "settings;preferences;screensaver;lock screen;"
 msgstr ""
 "settings;preferences;screensaver;lock screen;баптаулар;параметрлер;экран "
-"сақтағышы;экранды бұғаттау;"
+"сақтағышы;экранды құлыптау;"
 
 #: data/xfce4-screensaver.desktop.in:4
 msgid "Screensavers"
-msgstr "Экран сақтағыштары"
+msgstr "Экран сақтағыштар"
 
 #: data/xfce4-screensaver.desktop.in:5
 msgid "Screensaver themes"
@@ -97,13 +97,12 @@ msgstr "%s. Қолдану туралы ақпаратты --help арқылы �
 
 #: savers/floaters.c:1137
 msgid "Failed to initialize the windowing system."
-msgstr "Терезе жүйесін инициализациялау сәтсіз аяқталды."
+msgstr "Терезе жүйесін іске қосу сәтсіз аяқталды."
 
 #: savers/floaters.c:1142
 msgid "You must specify one image.  See --help for usage information.\n"
 msgstr ""
-"Сіз бір суретті көрсетуіңіз керек.  Қолдану туралы ақпаратты --help арқылы "
-"қараңыз.\n"
+"Бір сурет көрсету керек. Қолдану туралы ақпаратты --help арқылы қараңыз.\n"
 
 #: savers/slideshow.c:59
 msgid "Location to get images from"
@@ -111,7 +110,7 @@ msgstr "Суреттер алынатын орын"
 
 #: savers/slideshow.c:59
 msgid "PATH"
-msgstr "ОРНАЛАСУ"
+msgstr "ЖОЛ"
 
 #: savers/slideshow.c:61
 msgid "Color to use for images background"
@@ -155,7 +154,7 @@ msgstr "Поп-арт шаршылары"
 
 #: savers/xfce-popsquares.desktop.in.in:4
 msgid "A pop-art-ish grid of pulsing colors."
-msgstr "Соғып тұрған түстердің поп-арт стиліндегі торы."
+msgstr "Түстері ырғақты өзгеретін поп-арт стиліндегі тор."
 
 #: src/gs-auth-pam.c:373
 #, c-format
@@ -197,7 +196,7 @@ msgstr "хабарламалар шинасына қосылмаған"
 
 #: src/gs-listener-dbus.c:1987 src/gs-listener-dbus.c:2018
 msgid "screensaver already running in this session"
-msgstr "экран сақтағышы бұл сессияда қазірдің өзінде қосулы тұр"
+msgstr "осы сеанста экран сақтағыш іске қосылған"
 
 #. TRANSLATORS: adjust this accordingly for your locale format
 #: src/gs-lock-plug.c:308
@@ -211,21 +210,21 @@ msgstr "Уақыт аяқталды."
 
 #: src/xfce4-screensaver-command.c:53
 msgid "Causes the screensaver to exit gracefully"
-msgstr "Экран сақтағышының дұрыс аяқталуына мәжбүрлейді"
+msgstr "Экран сақтағыштың жұмысын қалыпты аяқтау"
 
 #: src/xfce4-screensaver-command.c:55
 msgid "Query the state of the screensaver"
-msgstr "Экран сақтағышының күйін сұрау"
+msgstr "Экран сақтағыштың қалып-күйін сұрау"
 
 #: src/xfce4-screensaver-command.c:57
 msgid "Query the length of time the screensaver has been active"
-msgstr "Экран сақтағышы белсенді болған уақыт ұзақтығын сұрау"
+msgstr "Экран сақтағыштың қанша уақыт белсенді болғанын сұрау"
 
 #: src/xfce4-screensaver-command.c:59
 msgid "Tells the running screensaver process to lock the screen immediately"
 msgstr ""
-"Жұмыс істеп тұрған экран сақтағышы процесіне экранды дереу бұғаттауды "
-"бұйырады"
+"Іске қосылған экран сақтағыш процесіне экранды дереу құлыптау командасын "
+"беру"
 
 #: src/xfce4-screensaver-command.c:61
 msgid "If the screensaver is active then switch to another graphics demo"
@@ -233,12 +232,11 @@ msgstr "Егер экран сақтағышы белсенді болса, ба
 
 #: src/xfce4-screensaver-command.c:63
 msgid "Turn the screensaver on (blank the screen)"
-msgstr "Экран сақтағышын қосу (экранды тазарту)"
+msgstr "Экран сақтағышты белсендіру (экранды тазарту)"
 
 #: src/xfce4-screensaver-command.c:65
 msgid "If the screensaver is active then deactivate it (un-blank the screen)"
-msgstr ""
-"Егер экран сақтағышы белсенді болса, оны өшіру (экранды қалпына келтіру)"
+msgstr "Белсенді экран сақтағышты сөндіру (экранды қалпына келтіру)"
 
 #: src/xfce4-screensaver-command.c:67
 msgid "Poke the running screensaver to simulate user activity"
@@ -251,16 +249,16 @@ msgid ""
 "Inhibit the screensaver from activating.  Command blocks while inhibit is "
 "active."
 msgstr ""
-"Экран сақтағышының белсендірілуіне тыйым салу. Тыйым салу белсенді болған "
-"кезде команда блокталады."
+"Экран сақтағыштың іске қосылуын уақытша тоқтату. Шектеу күшінде болғанда "
+"команда бұғатталады."
 
 #: src/xfce4-screensaver-command.c:71
 msgid "The calling application that is inhibiting the screensaver"
-msgstr "Экран сақтағышына тыйым салатын шақырушы қолданба"
+msgstr "Экран сақтағыштың іске қосылуын уақытша тоқтататын қолданба"
 
 #: src/xfce4-screensaver-command.c:73
 msgid "The reason for inhibiting the screensaver"
-msgstr "Экран сақтағышын тежеу себебі"
+msgstr "Экран сақтағыштың іске қосылуын уақытша тоқтату себебі"
 
 #: src/xfce4-screensaver-command.c:75 src/xfce4-screensaver-dialog.c:70
 #: src/xfce4-screensaver.c:58
@@ -282,16 +280,16 @@ msgstr "белсенді емес"
 
 #: src/xfce4-screensaver-command.c:193
 msgid "The screensaver is not inhibited\n"
-msgstr "Экран сақтағышы тежелмеген\n"
+msgstr "Экран сақтағыштың іске қосылуына кедергі жоқ\n"
 
 #: src/xfce4-screensaver-command.c:195
 msgid "The screensaver is being inhibited by:\n"
-msgstr "Экран сақтағышын тежеп тұрған:\n"
+msgstr "Экран сақтағыштың іске қосылуына кедергі келтіріп тұрғандар:\n"
 
 #: src/xfce4-screensaver-command.c:211
 #, c-format
 msgid "The screensaver has been active for %d seconds.\n"
-msgstr "Экран сақтағышы %d секунд бойы белсенді.\n"
+msgstr "Экран сақтағыш %d секунд бойы белсенді.\n"
 
 #: src/xfce4-screensaver-configure.py:167
 msgid "Part of Xfce Screensaver"
@@ -335,7 +333,7 @@ msgstr "Суреттерді қиып алмау"
 
 #: src/xfce4-screensaver-configure.py:389
 msgid "Restore Defaults"
-msgstr "Әдепкі қалпына келтіру"
+msgstr "Бастапқы күйге келтіру"
 
 #: src/xfce4-screensaver-configure.py:402
 msgid "Preferences"
@@ -343,7 +341,7 @@ msgstr "Баптаулар"
 
 #: src/xfce4-screensaver-configure.py:408
 msgid "About"
-msgstr "Осы туралы"
+msgstr "Бағдарлама туралы"
 
 #: src/xfce4-screensaver-configure.py:421
 msgid "Video"
@@ -401,15 +399,15 @@ msgstr "%s экран сақтағышында баптау опциялары �
 
 #: src/xfce4-screensaver-dialog.c:68
 msgid "Show debugging output"
-msgstr "Жөндеу шығысын көрсету"
+msgstr "Жөңдеу шығысын көрсету"
 
 #: src/xfce4-screensaver-dialog.c:72
 msgid "Show the logout button"
-msgstr "Шығу батырмасын көрсету"
+msgstr "Жүйеден шығу батырмасын көрсету"
 
 #: src/xfce4-screensaver-dialog.c:74
 msgid "Command to invoke from the logout button"
-msgstr "Шығу батырмасынан шақырылатын команда"
+msgstr "Жүйеден шығу батырмасын басқанда орындалатын команда"
 
 #: src/xfce4-screensaver-dialog.c:76
 msgid "Show the switch user button"
@@ -437,11 +435,11 @@ msgstr "Монитор ені"
 
 #: src/xfce4-screensaver-dialog.c:86
 msgid "Monitor index"
-msgstr "Монитор нұсқағышы"
+msgstr "Монитор индексі"
 
 #: src/xfce4-screensaver-dialog.c:240
 msgid "Checking..."
-msgstr "Тексеру..."
+msgstr "Тексерілуде..."
 
 #: src/xfce4-screensaver-dialog.ui:70
 msgid "%U"
@@ -461,7 +459,7 @@ msgstr "_Пайдаланушыны ауыстыру"
 
 #: src/xfce4-screensaver-dialog.ui:287
 msgid "_Log Out"
-msgstr "_Шығу"
+msgstr "Жүйеден ш_ығу"
 
 #: src/xfce4-screensaver-dialog.ui:303
 msgid "_Cancel"
@@ -469,7 +467,7 @@ msgstr "_Бас тарту"
 
 #: src/xfce4-screensaver-dialog.ui:319
 msgid "_Unlock"
-msgstr "_Блоктаудан босату"
+msgstr "Құлпын _ашу"
 
 #: src/xfce4-screensaver-dialog.ui:377
 msgid "<b>%h</b>"
@@ -531,11 +529,11 @@ msgstr "Алдын ала қарау"
 
 #: src/xfce4-screensaver-preferences.ui:370
 msgid "Running as root"
-msgstr "Root ретінде орындалуда"
+msgstr "root атынан орындалуда"
 
 #: src/xfce4-screensaver-preferences.ui:386
 msgid "The screen will not be locked for the root user."
-msgstr "Root пайдаланушысы үшін экран бұғатталмайды."
+msgstr "root пайдаланушысы үшін экран құлыпталмайды."
 
 #: src/xfce4-screensaver-preferences.ui:427
 msgid "Resolve"
@@ -548,7 +546,7 @@ msgstr ""
 
 #: src/xfce4-screensaver-preferences.ui:489
 msgid "Your computer may not be locked when you close the lid."
-msgstr "Қақпақты жапқан кезде компьютер бұғатталмауы мүмкін."
+msgstr "Қақпақты жапқанда компьютер құлыпталмауы мүмкін."
 
 #: src/xfce4-screensaver-preferences.ui:538
 msgid "Enable Screensaver"
@@ -568,7 +566,7 @@ msgstr "Баптау..."
 
 #: src/xfce4-screensaver-preferences.ui:729
 msgid "Change theme after:"
-msgstr "Теманы келесі уақыттан кейін өзгерту:"
+msgstr "Теманы ауыстыру аралығы:"
 
 #: src/xfce4-screensaver-preferences.ui:752
 #: src/xfce4-screensaver-preferences.ui:822
@@ -583,23 +581,25 @@ msgstr "Компьютер әрекетсіз болғанда экран сақ
 
 #: src/xfce4-screensaver-preferences.ui:798
 msgid "Regard the computer as _idle after:"
-msgstr "Компьютерді келесі уақыттан кейін ә_рекетсіз деп санау:"
+msgstr "Компьютерді ә_рекетсіз деп санауға дейінгі уақыт:"
 
 #: src/xfce4-screensaver-preferences.ui:837
 msgid "Inhibit screensaver for fullscreen applications"
-msgstr "Толық экранды қолданбалар үшін экран сақтағышын болдырмау"
+msgstr ""
+"Толық экрандағы қолданбалар үшін экран сақтағыштың іске қосылуына жол бермеу"
 
 #: src/xfce4-screensaver-preferences.ui:896
 msgid "Enable Lock Screen"
-msgstr "Экранды бұғаттауды іске қосу"
+msgstr "Экранды құлыптауды іске қосу"
 
 #: src/xfce4-screensaver-preferences.ui:940
 msgid "Lock Screen with Screensaver"
-msgstr "Экранды экран сақтағышымен бірге бұғаттау"
+msgstr "Экранды экран сақтағышымен бірге құлыптау"
 
 #: src/xfce4-screensaver-preferences.ui:970
 msgid "Lock the screen after the screensaver is active for:"
-msgstr "Экран сақтағышы белсенді болғаннан кейін экранды бұғаттау уақыты:"
+msgstr ""
+"Экран сақтағыш іске қосылғаннан кейін экранды құлыптауға дейінгі уақыт:"
 
 #: src/xfce4-screensaver-preferences.ui:1008
 msgid "On Screen Keyboard"
@@ -611,19 +611,19 @@ msgstr "Экрандағы пернетақта командасы:"
 
 #: src/xfce4-screensaver-preferences.ui:1063
 msgid "Session Status Messages"
-msgstr "Сеанс күйінің хабарламалары"
+msgstr "Сеанстың қалып-күйі туралы хабарламалар"
 
 #: src/xfce4-screensaver-preferences.ui:1093
 msgid "Logout"
-msgstr "Шығу"
+msgstr "Жүйеден шығу"
 
 #: src/xfce4-screensaver-preferences.ui:1123
 msgid "Logout command:"
-msgstr "Шығу командасы:"
+msgstr "Жүйеден шығу командасы:"
 
 #: src/xfce4-screensaver-preferences.ui:1147
 msgid "Enable logout after:"
-msgstr "Кейін жүйеден шығуды іске қосу:"
+msgstr "Жүйеден шығу мүмкіндігін іске қосуға дейінгі уақыт:"
 
 #: src/xfce4-screensaver-preferences.ui:1185
 msgid "User Switching"
@@ -631,20 +631,20 @@ msgstr "Пайдаланушыны ауыстыру"
 
 #: src/xfce4-screensaver-preferences.ui:1215
 msgid "Lock Screen with System Sleep"
-msgstr "Жүйе ұйқы режиміне өткенде экранды бұғаттау"
+msgstr "Жүйе ұйқы режиміне өткенде экранды құлыптау"
 
 #: src/xfce4-screensaver-preferences.ui:1256
 msgid "Lock Screen"
-msgstr "Экранды бұғаттау"
+msgstr "Экранды құлыптау"
 
 #: src/xfce4-screensaver.c:59
 msgid "Enable debugging code"
-msgstr "Жөндеу кодын іске қосу"
+msgstr "Жөңдеу кодын іске қосу"
 
 #: src/xfce4-screensaver.desktop.in.in:5
 msgid "Launch screensaver and locker program"
-msgstr "Экран сақтағышын және бұғаттау бағдарламасын жөнелту"
+msgstr "Экран сақтағыш пен экранды құлыптау бағдарламасын іске қосу"
 
 #: src/xfcekbd-indicator.c:408
 msgid "XKB initialization error"
-msgstr "XKB инициализациялау қатесі"
+msgstr "XKB жүйесін іске қосу қатесі"
