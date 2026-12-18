@@ -6,6 +6,17 @@ xfce4-screensaver is a screen saver and locker for the
 [Xfce](https://www.xfce.org/) desktop environment that aims to have simple,
 sane, secure defaults and be well integrated with the desktop.
 
+The project provides several components:
+
+* `xfce4-screensaver`: the daemon that tracks idle time, runs the screensavers
+  and locks the screen.
+* `xfce4-screensaver-dialog`: the unlock dialog, run by the daemon to check
+  the password.
+* `xfce4-screensaver-preferences`: the settings dialog.
+* `xfce4-screensaver-command`: a command-line tool to control and query the
+  daemon over D-Bus (e.g. `xfce4-screensaver-command --lock`).
+* A few built-in screensavers (floaters, popsquares, slideshow).
+
 It is a port of [MATE Screensaver](https://github.com/mate-desktop/mate-screensaver),
 itself a port of [GNOME Screensaver](https://gitlab.gnome.org/Archive/gnome-screensaver),
 tightly integrated with the Xfce libraries and the Xfconf configuration
