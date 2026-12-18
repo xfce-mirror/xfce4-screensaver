@@ -638,33 +638,10 @@ preview_set_theme (const char *theme,
 }
 
 static void
-help_display (void) {
-    GError *error;
-
-    error = NULL;
-    gtk_show_uri_on_window (NULL,
-                            "https://docs.xfce.org/apps/screensaver/start",
-                            GDK_CURRENT_TIME,
-                            &error);
-
-    if (error != NULL) {
-        GtkWidget *d;
-
-        d = gtk_message_dialog_new (NULL,
-                                    GTK_DIALOG_MODAL | GTK_DIALOG_DESTROY_WITH_PARENT,
-                                    GTK_MESSAGE_ERROR, GTK_BUTTONS_OK,
-                                    "%s", error->message);
-        gtk_dialog_run (GTK_DIALOG (d));
-        gtk_widget_destroy (d);
-        g_error_free (error);
-    }
-}
-
-static void
 response_cb (GtkWidget *widget,
              int response_id) {
     if (response_id == GTK_RESPONSE_HELP) {
-        help_display ();
+        xfce_dialog_show_help (GTK_WINDOW (widget), "xfce4-screensaver", "start", NULL);
     } else if (response_id == GTK_RESPONSE_REJECT) {
         GError *error;
         gboolean res;
