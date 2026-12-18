@@ -1,10 +1,6 @@
 subdir('icons')
 subdir('images')
 
-install_man('xfce4-screensaver-command.1')
-install_man('xfce4-screensaver-preferences.1')
-install_man('xfce4-screensaver.1')
-
 i18n.merge_file(
   input: 'xfce4-screensaver-preferences.desktop.in',
   output: 'xfce4-screensaver-preferences.desktop',
