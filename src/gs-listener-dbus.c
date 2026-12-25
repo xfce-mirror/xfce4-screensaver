@@ -96,6 +96,10 @@ struct GSListenerDBusPrivate {
     gboolean have_logind;
 #endif
 
+#ifdef WITH_CONSOLE_KIT
+    guint32 ck_throttle_cookie;
+#endif
+
     int sleep_inhibitor;
 };
 
