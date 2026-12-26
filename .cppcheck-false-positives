@@ -1,4 +1,5 @@
-unreadVariable:src/gs-listener-dbus.c:273
+unreadVariable:src/gs-listener-dbus.c:278
+unreadVariable:src/gs-listener-dbus.c:1470
 unreadVariable:src/xfce-desktop-utils.c:85
 unreadVariable:src/xfce-desktop-utils.c:87
 deallocuse:src/xfce4-screensaver-preferences.c:997
