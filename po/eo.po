@@ -1,0 +1,644 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.xfce4-screensaver package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2024
+# Xfce Bot <transifex@xfce.org>, 2024
+# Szafranek13 <szafranek13@proton.me>, 2026
+# Warut Bunprasert <warut.b@disroot.org>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce-apps.xfce4-screensaver\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2024-12-22 00:50+0100\n"
+"PO-Revision-Date: 2018-10-16 16:27+0000\n"
+"Last-Translator: Warut Bunprasert <warut.b@disroot.org>, 2026\n"
+"Language-Team: Esperanto (https://app.transifex.com/xfce/teams/16840/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/xfce4-screensaver-preferences.desktop.in:3
+#: src/xfce4-screensaver.desktop.in.in:4
+msgid "Xfce Screensaver"
+msgstr "Ekrankurteno de Xfce"
+
+#: data/xfce4-screensaver-preferences.desktop.in:4
+msgid "Set your screensaver preferences"
+msgstr "Agordi vian ekrankurtenon"
+
+#: data/xfce4-screensaver-preferences.desktop.in:5
+#: src/xfce4-screensaver-preferences.ui:875
+#: src/xfce4-screensaver.desktop.in.in:6
+msgid "Screensaver"
+msgstr "Ekrankurteno"
+
+#: data/xfce4-screensaver-preferences.desktop.in:11
+msgid "settings;preferences;screensaver;lock screen;"
+msgstr "agordoj;preferoj;ekrankurteno;ŝlosi ekranon;"
+
+#: data/xfce4-screensaver.desktop.in:4
+msgid "Screensavers"
+msgstr "Ekrankurtenoj"
+
+#: data/xfce4-screensaver.desktop.in:5
+msgid "Screensaver themes"
+msgstr "Etosoj de ekrankurteno"
+
+#: savers/floaters.c:93
+msgid "Show paths that images follow"
+msgstr "Montri vojojn, kiujn bildoj sekvas"
+
+#: savers/floaters.c:96
+msgid "Occasionally rotate images as they move"
+msgstr "Foje rotacii bildojn dum ilia moviĝo"
+
+#: savers/floaters.c:99
+msgid "Print out frame rate and other statistics"
+msgstr "Presi bildfrekvencon kaj aliajn statistikojn"
+
+#: savers/floaters.c:102
+msgid "The maximum number of images to keep on screen"
+msgstr "La maksimuma nombro da bildoj samtempe sur la ekrano"
+
+#: savers/floaters.c:102
+msgid "MAX_IMAGES"
+msgstr "MAKS_BILDOJ"
+
+#: savers/floaters.c:105
+msgid "The initial size and position of window"
+msgstr "La komencaj grando kaj pozicio de la fenestro"
+
+#: savers/floaters.c:105
+msgid "WIDTHxHEIGHT+X+Y"
+msgstr "LARĜOxALTO+X+Y"
+
+#: savers/floaters.c:108
+msgid "The source image to use"
+msgstr "La uzota fontobildo"
+
+#. translators: the word "image" here
+#. * represents a command line argument
+#: savers/floaters.c:1127
+msgid "image - floats images around the screen"
+msgstr "bildo - ŝvebigas bildojn sur la ekrano"
+
+#: savers/floaters.c:1131 savers/popsquares.c:54
+#, c-format
+msgid "%s. See --help for usage information.\n"
+msgstr "%s. Vidu --help por informoj pri uzado.\n"
+
+#: savers/floaters.c:1137
+msgid "Failed to initialize the windowing system."
+msgstr "Malsukcesis pravalorizi la fenestran sistemon."
+
+#: savers/floaters.c:1142
+msgid "You must specify one image.  See --help for usage information.\n"
+msgstr "Vi devas specifi unu bildon.  Vidu --help por informoj pri uzado.\n"
+
+#: savers/slideshow.c:59
+msgid "Location to get images from"
+msgstr "Loko, el kiu preni bildojn"
+
+#: savers/slideshow.c:59
+msgid "PATH"
+msgstr "VOJO"
+
+#: savers/slideshow.c:61
+msgid "Color to use for images background"
+msgstr "Koloro uzota por la fono de bildoj"
+
+#: savers/slideshow.c:61
+msgid "\"#rrggbb\""
+msgstr "\"#rrggbb\""
+
+#: savers/slideshow.c:63
+msgid "Do not randomize pictures from location"
+msgstr "Ne hazardigi bildojn el la loko"
+
+#: savers/slideshow.c:65
+msgid "Do not try to stretch images on screen"
+msgstr "Ne provi streĉi bildojn sur la ekrano"
+
+#: savers/slideshow.c:67
+msgid "Do not crop images to the screen size"
+msgstr "Ne stuci bildojn al la grando de la ekrano"
+
+#: savers/xfce-floaters.desktop.in.in:3
+msgid "Floating Xfce"
+msgstr "Ŝvebanta Xfce"
+
+#: savers/xfce-floaters.desktop.in.in:4
+msgid "Bubbles the Xfce logo around the screen"
+msgstr "Ŝvebigas la emblemon de Xfce kiel vezikojn tra la ekrano"
+
+#: savers/xfce-personal-slideshow.desktop.in.in:3
+msgid "Slideshow"
+msgstr "Bildoprezentado"
+
+#: savers/xfce-personal-slideshow.desktop.in.in:4
+msgid "Display a slideshow from your Pictures folder"
+msgstr "Montri bildoprezentadon el via dosierujo de bildoj"
+
+#: savers/xfce-popsquares.desktop.in.in:3
+msgid "Pop art squares"
+msgstr "Pop-artaj kvadratoj"
+
+#: savers/xfce-popsquares.desktop.in.in:4
+msgid "A pop-art-ish grid of pulsing colors."
+msgstr "Popart-eca krado de pulsantaj koloroj."
+
+#: src/gs-auth-pam.c:373
+#, c-format
+msgid "Unable to establish service %s: %s\n"
+msgstr "Ne eblas establi la servon %s: %s\n"
+
+#: src/gs-auth-pam.c:399
+#, c-format
+msgid "Can't set PAM_TTY=%s"
+msgstr "Ne eblas agordi PAM_TTY=%s"
+
+#: src/gs-auth-pam.c:430
+msgid "Incorrect password."
+msgstr "Malĝusta pasvorto."
+
+#: src/gs-auth-pam.c:432 src/xfce4-screensaver-dialog.c:280
+msgid "Authentication failed."
+msgstr "Aŭtentokontrolo malsukcesis."
+
+#: src/gs-auth-pam.c:446
+msgid "Not permitted to gain access at this time."
+msgstr "Nuntempe aliro ne estas permesata."
+
+#: src/gs-auth-pam.c:452
+msgid "No longer permitted to access the system."
+msgstr "Aliro al la sistemo ne plu estas permesata."
+
+#: src/gs-auth-pam.c:660
+msgid "Username:"
+msgstr "Uzantnomo:"
+
+#: src/gs-listener-dbus.c:1968
+msgid "failed to register with the message bus"
+msgstr "malsukcesis registri ĉe la mesaĝbuso"
+
+#: src/gs-listener-dbus.c:1978
+msgid "not connected to the message bus"
+msgstr "ne konektita al la mesaĝbuso"
+
+#: src/gs-listener-dbus.c:1987 src/gs-listener-dbus.c:2018
+msgid "screensaver already running in this session"
+msgstr "ekrankurteno jam rulas en ĉi tiu seanco"
+
+#. TRANSLATORS: adjust this accordingly for your locale format
+#: src/gs-lock-plug.c:308
+msgctxt "Date"
+msgid "%A, %B %e   %H:%M"
+msgstr "%A, %e-a de %B   %H:%M"
+
+#: src/gs-lock-plug.c:398
+msgid "Time has expired."
+msgstr "La tempo finiĝis."
+
+#: src/xfce4-screensaver-command.c:53
+msgid "Causes the screensaver to exit gracefully"
+msgstr "Igas la ekrankurtenon orde eliri"
+
+#: src/xfce4-screensaver-command.c:55
+msgid "Query the state of the screensaver"
+msgstr "Demandi la staton de la ekrankurteno"
+
+#: src/xfce4-screensaver-command.c:57
+msgid "Query the length of time the screensaver has been active"
+msgstr "Demandi, kiom longe la ekrankurteno estas aktiva"
+
+#: src/xfce4-screensaver-command.c:59
+msgid "Tells the running screensaver process to lock the screen immediately"
+msgstr "Diras al la rulanta procezo de la ekrankurteno tuj ŝlosi la ekranon"
+
+#: src/xfce4-screensaver-command.c:61
+msgid "If the screensaver is active then switch to another graphics demo"
+msgstr "Se la ekrankurteno estas aktiva, ŝanĝi al alia grafika demonstraĵo"
+
+#: src/xfce4-screensaver-command.c:63
+msgid "Turn the screensaver on (blank the screen)"
+msgstr "Ŝalti la ekrankurtenon (malplenigi la ekranon)"
+
+#: src/xfce4-screensaver-command.c:65
+msgid "If the screensaver is active then deactivate it (un-blank the screen)"
+msgstr ""
+"Se la ekrankurteno estas aktiva, malaktivigi ĝin (remontri la ekranon)"
+
+#: src/xfce4-screensaver-command.c:67
+msgid "Poke the running screensaver to simulate user activity"
+msgstr "Tuŝeti la rulantan ekrankurtenon por simuli agadon de uzanto"
+
+#: src/xfce4-screensaver-command.c:69
+msgid ""
+"Inhibit the screensaver from activating.  Command blocks while inhibit is "
+"active."
+msgstr ""
+"Malhelpi aktiviĝon de la ekrankurteno.  La komando blokas, dum la malhelpo "
+"aktivas."
+
+#: src/xfce4-screensaver-command.c:71
+msgid "The calling application that is inhibiting the screensaver"
+msgstr "La vokanta aplikaĵo, kiu malhelpas la ekrankurtenon"
+
+#: src/xfce4-screensaver-command.c:73
+msgid "The reason for inhibiting the screensaver"
+msgstr "La kialo de malhelpo de la ekrankurteno"
+
+#: src/xfce4-screensaver-command.c:75 src/xfce4-screensaver-dialog.c:70
+#: src/xfce4-screensaver.c:58
+msgid "Version of this application"
+msgstr "Versio de ĉi tiu aplikaĵo"
+
+#: src/xfce4-screensaver-command.c:182
+#, c-format
+msgid "The screensaver is %s\n"
+msgstr "La ekrankurteno estas %s\n"
+
+#: src/xfce4-screensaver-command.c:182
+msgid "active"
+msgstr "aktiva"
+
+#: src/xfce4-screensaver-command.c:182
+msgid "inactive"
+msgstr "malaktiva"
+
+#: src/xfce4-screensaver-command.c:193
+msgid "The screensaver is not inhibited\n"
+msgstr "La ekrankurteno ne estas malhelpata\n"
+
+#: src/xfce4-screensaver-command.c:195
+msgid "The screensaver is being inhibited by:\n"
+msgstr "La ekrankurteno estas malhelpata de:\n"
+
+#: src/xfce4-screensaver-command.c:211
+#, c-format
+msgid "The screensaver has been active for %d seconds.\n"
+msgstr "La ekrankurteno estas aktiva dum %d sekundoj.\n"
+
+#: src/xfce4-screensaver-configure.py:167
+msgid "Part of Xfce Screensaver"
+msgstr "Parto de la ekrankurteno de Xfce"
+
+#: src/xfce4-screensaver-configure.py:178
+msgid "Max number of images"
+msgstr "Maksimuma nombro da bildoj"
+
+#: src/xfce4-screensaver-configure.py:181
+msgid "Show paths"
+msgstr "Montri vojojn"
+
+#: src/xfce4-screensaver-configure.py:183
+msgid "Do rotations"
+msgstr "Rotacii"
+
+#: src/xfce4-screensaver-configure.py:185
+msgid "Print stats"
+msgstr "Presi statistikojn"
+
+#: src/xfce4-screensaver-configure.py:188
+msgid "Location"
+msgstr "Loko"
+
+#: src/xfce4-screensaver-configure.py:191
+msgid "Background color"
+msgstr "Fonkoloro"
+
+#: src/xfce4-screensaver-configure.py:193
+msgid "Do not randomize images"
+msgstr "Ne hazardigi bildojn"
+
+#: src/xfce4-screensaver-configure.py:195
+msgid "Do not stretch images"
+msgstr "Ne streĉi bildojn"
+
+#: src/xfce4-screensaver-configure.py:197
+msgid "Do not crop images"
+msgstr "Ne stuci bildojn"
+
+#: src/xfce4-screensaver-configure.py:389
+msgid "Restore Defaults"
+msgstr "Restarigi defaŭltojn"
+
+#: src/xfce4-screensaver-configure.py:402
+msgid "Preferences"
+msgstr "Agordoj"
+
+#: src/xfce4-screensaver-configure.py:408
+msgid "About"
+msgstr "Pri"
+
+#: src/xfce4-screensaver-configure.py:421
+msgid "Video"
+msgstr "Video"
+
+#: src/xfce4-screensaver-configure.py:729
+msgid "Configure an individual screensaver"
+msgstr "Agordi unuopan ekrankurtenon"
+
+#: src/xfce4-screensaver-configure.py:731
+msgid "screensaver name to configure"
+msgstr "nomo de agordota ekrankurteno"
+
+#: src/xfce4-screensaver-configure.py:733
+msgid "check if screensaver is configurable"
+msgstr "kontroli, ĉu la ekrankurteno estas agordebla"
+
+#: src/xfce4-screensaver-configure.py:737
+msgid "Unable to configure screensaver"
+msgstr "Ne eblas agordi la ekrankurtenon"
+
+#: src/xfce4-screensaver-configure.py:741
+msgid "Screensaver required."
+msgstr "Ekrankurteno estas postulata."
+
+#: src/xfce4-screensaver-configure.py:749
+#, python-format
+msgid "File not found: %s"
+msgstr "Dosiero ne trovita: %s"
+
+#: src/xfce4-screensaver-configure.py:757
+#, python-format
+msgid "Unrecognized file type: %s"
+msgstr "Nerekonata dosiertipo: %s"
+
+#: src/xfce4-screensaver-configure.py:761
+#, python-format
+msgid "Failed to process file: %s"
+msgstr "Malsukcesis trakti la dosieron: %s"
+
+#: src/xfce4-screensaver-configure.py:766
+#, python-format
+msgid "Screensaver %s is configurable."
+msgstr "La ekrankurteno %s estas agordebla."
+
+#: src/xfce4-screensaver-configure.py:768
+#, python-format
+msgid "Screensaver %s is not configurable."
+msgstr "La ekrankurteno %s ne estas agordebla."
+
+#: src/xfce4-screensaver-configure.py:772
+#, python-format
+msgid "Screensaver %s has no configuration options."
+msgstr "La ekrankurteno %s ne havas agordajn opciojn."
+
+#: src/xfce4-screensaver-dialog.c:68
+msgid "Show debugging output"
+msgstr "Montri sencimigan eligon"
+
+#: src/xfce4-screensaver-dialog.c:72
+msgid "Show the logout button"
+msgstr "Montri la elsalutan butonon"
+
+#: src/xfce4-screensaver-dialog.c:74
+msgid "Command to invoke from the logout button"
+msgstr "Komando vokota per la elsaluta butono"
+
+#: src/xfce4-screensaver-dialog.c:76
+msgid "Show the switch user button"
+msgstr "Montri la butonon por ŝanĝi uzanton"
+
+#: src/xfce4-screensaver-dialog.c:78
+msgid "Message to show in the dialog"
+msgstr "Mesaĝo montrota en la dialogo"
+
+#: src/xfce4-screensaver-dialog.c:78 src/xfce4-screensaver-dialog.c:80
+msgid "MESSAGE"
+msgstr "MESAĜO"
+
+#: src/xfce4-screensaver-dialog.c:80
+msgid "Not used"
+msgstr "Ne uzata"
+
+#: src/xfce4-screensaver-dialog.c:82
+msgid "Monitor height"
+msgstr "Alto de ekrano"
+
+#: src/xfce4-screensaver-dialog.c:84
+msgid "Monitor width"
+msgstr "Larĝo de ekrano"
+
+#: src/xfce4-screensaver-dialog.c:86
+msgid "Monitor index"
+msgstr "Indekso de ekrano"
+
+#: src/xfce4-screensaver-dialog.c:240
+msgid "Checking..."
+msgstr "Kontrolado..."
+
+#: src/xfce4-screensaver-dialog.ui:70
+msgid "%U"
+msgstr "%U"
+
+#: src/xfce4-screensaver-dialog.ui:98
+msgid "Enter your password"
+msgstr "Enigu vian pasvorton"
+
+#: src/xfce4-screensaver-dialog.ui:211
+msgid "You have the Caps Lock key on."
+msgstr "La majuskla baskulo estas ŝaltita."
+
+#: src/xfce4-screensaver-dialog.ui:271
+msgid "_Switch User"
+msgstr "Ŝanĝi _uzanton"
+
+#: src/xfce4-screensaver-dialog.ui:287
+msgid "_Log Out"
+msgstr "_Elsaluti"
+
+#: src/xfce4-screensaver-dialog.ui:303
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: src/xfce4-screensaver-dialog.ui:319
+msgid "_Unlock"
+msgstr "_Malŝlosi"
+
+#: src/xfce4-screensaver-dialog.ui:377
+msgid "<b>%h</b>"
+msgstr "<b>%h</b>"
+
+#: src/xfce4-screensaver-dialog.ui:391
+#, c-format
+msgid "<b>%s</b>"
+msgstr "<b>%s</b>"
+
+#: src/xfce4-screensaver-preferences.c:91
+msgid "Settings manager socket"
+msgstr "Agordo-administrila konekt-interfaco"
+
+#: src/xfce4-screensaver-preferences.c:91
+msgid "SOCKET ID"
+msgstr "ID de konekt-interfaco"
+
+#: src/xfce4-screensaver-preferences.c:730
+msgid "Blank screen"
+msgstr "Malplena ekrano"
+
+#: src/xfce4-screensaver-preferences.c:736
+msgid "Random"
+msgstr "Hazarda"
+
+#: src/xfce4-screensaver-preferences.c:1754
+msgid "Setting locked by administrator."
+msgstr "Agordo ŝlosita de la administranto."
+
+#: src/xfce4-screensaver-preferences.c:1795
+msgid "Could not load the main interface"
+msgstr "Ne eblis ŝargi la ĉefan fasadon"
+
+#: src/xfce4-screensaver-preferences.c:1797
+msgid "Please make sure that the screensaver is properly installed"
+msgstr "Bonvolu certigi, ke la ekrankurteno estas ĝuste instalita"
+
+#: src/xfce4-screensaver-preferences.ui:38
+msgid "Screensaver Preview"
+msgstr "Antaŭrigardo de ekrankurteno"
+
+#: src/xfce4-screensaver-preferences.ui:78
+msgid "<b>Screensaver preview</b>"
+msgstr "<b>Antaŭrigardo de ekrankurteno</b>"
+
+#: src/xfce4-screensaver-preferences.ui:227
+msgid "Screensaver Preferences"
+msgstr "Agordoj de ekrankurteno"
+
+#: src/xfce4-screensaver-preferences.ui:262
+msgid "Power _Management"
+msgstr "_Kurentomastrumado"
+
+#: src/xfce4-screensaver-preferences.ui:279
+#: src/xfce4-screensaver-preferences.ui:608
+msgid "Preview"
+msgstr "Antaŭrigardo"
+
+#: src/xfce4-screensaver-preferences.ui:370
+msgid "Running as root"
+msgstr "Rulas kiel ĉefuzanto (root)"
+
+#: src/xfce4-screensaver-preferences.ui:386
+msgid "The screen will not be locked for the root user."
+msgstr "La ekrano ne estos ŝlosita por la ĉefuzanto (root)."
+
+#: src/xfce4-screensaver-preferences.ui:427
+msgid "Resolve"
+msgstr "Solvi"
+
+#: src/xfce4-screensaver-preferences.ui:473
+msgid "Xfce Power Manager is not configured to handle laptop lid events"
+msgstr ""
+"La kurento-administrilo de Xfce ne estas agordita por trakti eventojn de la "
+"kovrilo de tekokomputilo"
+
+#: src/xfce4-screensaver-preferences.ui:489
+msgid "Your computer may not be locked when you close the lid."
+msgstr "Via komputilo eble ne estos ŝlosita, kiam vi fermos la kovrilon."
+
+#: src/xfce4-screensaver-preferences.ui:538
+msgid "Enable Screensaver"
+msgstr "Ŝalti ekrankurtenon"
+
+#: src/xfce4-screensaver-preferences.ui:592
+msgid "Theme"
+msgstr "Etoso"
+
+#: src/xfce4-screensaver-preferences.ui:688
+msgid "Configure screensaver"
+msgstr "Agordi ekrankurtenon"
+
+#: src/xfce4-screensaver-preferences.ui:689
+msgid "Configure..."
+msgstr "Agordi..."
+
+#: src/xfce4-screensaver-preferences.ui:729
+msgid "Change theme after:"
+msgstr "Ŝanĝi etoson post:"
+
+#: src/xfce4-screensaver-preferences.ui:752
+#: src/xfce4-screensaver-preferences.ui:822
+#: src/xfce4-screensaver-preferences.ui:993
+#: src/xfce4-screensaver-preferences.ui:1170
+msgid "minutes"
+msgstr "minutoj"
+
+#: src/xfce4-screensaver-preferences.ui:767
+msgid "Activate screensaver when computer is idle"
+msgstr "Aktivigi la ekrankurtenon, kiam la komputilo estas senokupa"
+
+#: src/xfce4-screensaver-preferences.ui:798
+msgid "Regard the computer as _idle after:"
+msgstr "Konsideri la komputilon _senokupa post:"
+
+#: src/xfce4-screensaver-preferences.ui:837
+msgid "Inhibit screensaver for fullscreen applications"
+msgstr "Malhelpi la ekrankurtenon ĉe tutekranaj aplikaĵoj"
+
+#: src/xfce4-screensaver-preferences.ui:896
+msgid "Enable Lock Screen"
+msgstr "Ŝalti ŝlosadon de la ekrano"
+
+#: src/xfce4-screensaver-preferences.ui:940
+msgid "Lock Screen with Screensaver"
+msgstr "Ŝlosi la ekranon kun la ekrankurteno"
+
+#: src/xfce4-screensaver-preferences.ui:970
+msgid "Lock the screen after the screensaver is active for:"
+msgstr "Ŝlosi la ekranon, post kiam la ekrankurteno estis aktiva dum:"
+
+#: src/xfce4-screensaver-preferences.ui:1008
+msgid "On Screen Keyboard"
+msgstr "Surekrana klavaro"
+
+#: src/xfce4-screensaver-preferences.ui:1038
+msgid "On screen keyboard command:"
+msgstr "Komando de surekrana klavaro:"
+
+#: src/xfce4-screensaver-preferences.ui:1063
+msgid "Session Status Messages"
+msgstr "Mesaĝoj pri stato de seanco"
+
+#: src/xfce4-screensaver-preferences.ui:1093
+msgid "Logout"
+msgstr "Elsaluto"
+
+#: src/xfce4-screensaver-preferences.ui:1123
+msgid "Logout command:"
+msgstr "Elsaluta komando:"
+
+#: src/xfce4-screensaver-preferences.ui:1147
+msgid "Enable logout after:"
+msgstr "Ebligi elsaluton post:"
+
+#: src/xfce4-screensaver-preferences.ui:1185
+msgid "User Switching"
+msgstr "Ŝanĝo de uzanto"
+
+#: src/xfce4-screensaver-preferences.ui:1215
+msgid "Lock Screen with System Sleep"
+msgstr "Ŝlosi la ekranon ĉe dormo de la sistemo"
+
+#: src/xfce4-screensaver-preferences.ui:1256
+msgid "Lock Screen"
+msgstr "Ŝlosi ekranon"
+
+#: src/xfce4-screensaver.c:59
+msgid "Enable debugging code"
+msgstr "Ŝalti sencimigan kodon"
+
+#: src/xfce4-screensaver.desktop.in.in:5
+msgid "Launch screensaver and locker program"
+msgstr "Lanĉi la programon de ekrankurteno kaj ŝlosado"
+
+#: src/xfcekbd-indicator.c:408
+msgid "XKB initialization error"
+msgstr "Eraro de pravalorizo de XKB"
